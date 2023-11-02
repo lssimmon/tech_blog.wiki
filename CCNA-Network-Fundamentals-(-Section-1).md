@@ -2,7 +2,9 @@
 
 1. Routers
    - Role:
-! balah
+Transmit data to and from the internet.
+Routes traffic (sends and receives data) from one network to another (ex. LAN to Internet)
+
    - Function:
 2. Layer 1 and Layer 2 switches
    - Role:
