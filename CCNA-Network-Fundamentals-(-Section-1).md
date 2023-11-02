@@ -9,6 +9,7 @@ A router's role is to be the communication point between different nextworks.
 Routes traffic (sends and receives data) from one network to another (ex. LAN to Internet)
 Decides the best route for the data to get to its destination
 2. Layer 1 and Layer 2 switches
+Central connection point between all devices on a network
    - Role:
    - Function:
 3. Next-generation firewalls and IPS
