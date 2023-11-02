@@ -2,7 +2,7 @@
 
 1. Routers
    - Role:
->! spoiler test
+! balah
    - Function:
 2. Layer 1 and Layer 2 switches
    - Role:
