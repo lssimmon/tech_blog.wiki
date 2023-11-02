@@ -1,11 +1,13 @@
 ### Explain the role and function of network components
 
 1. Routers
-   - Role:
-Transmit data to and from the internet.
-Routes traffic (sends and receives data) from one network to another (ex. LAN to Internet)
+   - Role: 
+A router's role is to be the communication point between different nextworks.
+
 
    - Function:
+Routes traffic (sends and receives data) from one network to another (ex. LAN to Internet)
+Decides the best route for the data to get to its destination
 2. Layer 1 and Layer 2 switches
    - Role:
    - Function:
